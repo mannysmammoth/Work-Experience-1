@@ -279,45 +279,6 @@ img {
   display: block;
 }
 
-/* Tables View Modification */
-
-@media (max-width: 980px) {
-  .hero-inner {
-    display: flex;
-    flex-direction: column;
-  }
-
-  .hero-text {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    text-align: center;
-  }
-
-  .hero-media {
-    max-width: 100%;
-  }
-
-  /* Phones View Modification */
-
-  @media (max-width: 915px) {
-    .container {
-      display: flex;
-      flex-direction: column;
-    }
-
-    .site-header--home .nav-links {
-      display: flex;
-      flex-wrap: wrap;
-      justify-content: center;
-    }
-
-    .site-header--home {
-      padding: 16px 24px;
-    }
-  }
-}
-
 /* Trust strip */
 
 .trust {
@@ -848,3 +809,52 @@ img {
     grid-template-columns: 1fr;
   }
 }
+
+/* Tables View Modification */
+
+@media (max-width: 980px) {
+  .hero-inner {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .hero-text {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  .hero-media {
+    max-width: 100%;
+  }
+
+  @media (max-width: 768px) {
+    .playbook-grid {
+      display: block;
+    }
+
+    .card {
+      margin-bottom: 60px;
+    }
+  }
+
+  /* Phones View Modification */
+
+  @media (max-width: 915px) {
+    .container {
+      display: flex;
+      flex-direction: column;
+    }
+
+    .site-header--home .nav-links {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+    }
+
+    .site-header--home {
+      padding: 16px 24px;
+    }
+  }
+} 
