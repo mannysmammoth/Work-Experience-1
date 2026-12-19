@@ -842,12 +842,6 @@ img {
     margin-top: 6px;
     justify-content: space-between;
   }
-
-  .site-header--home .nav-links {
-      flex-direction: column;
-      margin: 24px;
-    }
-  
 }
 
 /* Phones & Small Phones */
