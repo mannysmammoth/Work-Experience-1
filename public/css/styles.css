@@ -867,13 +867,8 @@ img {
 
   .footer-grid {
     grid-template-columns: 1fr;
-  }
-
-  .site-header--home {
-      display: flex;
-      flex-direction: column;
-    }
-  }
+  } 
+}
 
 @media (max-width: 390px) {
 
