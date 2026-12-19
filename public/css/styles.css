@@ -864,7 +864,7 @@ img {
   } 
 }
 
-@media (max-width: 390px) {
+@media (max-width: 396px) {
 
     .hero-actions {
       flex-direction: column;
