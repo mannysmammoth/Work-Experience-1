@@ -38,17 +38,13 @@
         </div>
         <div class="hero-media">
           <picture>
-          <img 
-            class="hero-image" 
-            src="images/hero-weekly-plan.jpg" 
-            alt="A business owner at her desk with a laptop and an open planner"
-            srcset="
-              images/desktop/hero-weekly-plan-1000.jpg 1200w,
-              images/tablet/hero-weekly-plan-750.jpg 768w,
-              images/phones/hero-weekly-plan-450.jpg 450w
-            "
-            sizes="(min-width: 1200px) 100vw, 50vw"
-          >
+            <source
+              media="(min-width: 450px)"
+              srcset="images/tablet/hero-weekly-plan-750.jpg">
+            <img
+              class="hero-image"
+              src="images/phones/hero-weekly-plan-450.jpg"
+              alt="A business owner at her desk with a laptop and an open planner">
           </picture>
         </div>
       </div>
