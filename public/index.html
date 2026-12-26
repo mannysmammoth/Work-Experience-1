@@ -5,14 +5,11 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Calico Media | Growth planning for local businesses</title>
   <meta name="description" content="Calico helps local businesses grow their customer base with specific, measurable, realistic goals and a rapid growth plan you can run every week.">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@100;200;300;400;500;600;700;800;900&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/styles.css">
 </head>
 <body>
   <header class="site-header site-header--home">
-    <div class="container">
+    <div class="container top-container">
       <a class="logo" href="index.html"><span class="logo-mark"></span>Calico Media</a>
       <nav aria-label="Main">
         <ul class="nav-links">
@@ -40,7 +37,15 @@
           </div>
         </div>
         <div class="hero-media">
-          <img class="hero-image" src="images/hero-weekly-plan.jpg" alt="A business owner at her desk with a laptop and an open planner">
+          <picture>
+            <source
+              media="(min-width: 450px)"
+              srcset="images/tablet/hero-weekly-plan-750.jpg">
+            <img
+              class="hero-image"
+              src="images/phones/hero-weekly-plan-450.jpg"
+              alt="A business owner at her desk with a laptop and an open planner">
+          </picture>
         </div>
       </div>
     </section>
@@ -68,7 +73,17 @@
 
         <div class="feature-row">
           <div class="feature-media">
-            <img src="images/feature-goal-builder.jpg" alt="Growth charts on a laptop and phone beside a cup of tea">
+            <img 
+              loading="lazy" 
+              src="images/feature-goal-builder.jpg" 
+              alt="Growth charts on a laptop and phone beside a cup of tea"
+              srcset="
+                images/desktop/feature-goal-builder-1000.jpg 1200w,
+                images/tablet/feature-goal-builder-750.jpg 768w,
+                images/phones/feature-goal-builder-450.jpg 450w
+              "
+              sizes="(min-width: 1200px) 100vw, 50vw"
+            >
           </div>
           <div>
             <h3>Goal builder</h3>
@@ -79,7 +94,17 @@
 
         <div class="feature-row feature-row--reverse">
           <div class="feature-media">
-            <img src="images/feature-growth-plan.jpg" alt="An open planner showing the weeks ahead">
+            <img 
+              loading="lazy" 
+              src="images/feature-growth-plan.jpg" 
+              alt="An open planner showing the weeks ahead"
+              srcset="
+                images/desktop/feature-growth-plan-1000.jpg 1200w,
+                images/tablet/feature-growth-plan-750.jpg 768w,
+                images/phones/feature-growth-plan-450.jpg 450w
+              "
+              sizes="(min-width: 1200px) 100vw, 50vw"
+            >
           </div>
           <div>
             <h3>Rapid growth plans</h3>
@@ -90,7 +115,17 @@
 
         <div class="feature-row">
           <div class="feature-media">
-            <img src="images/feature-monday-checkin.jpg" alt="Checking a phone over coffee on a Monday morning">
+            <img 
+              loading="lazy" 
+              src="images/feature-monday-checkin.jpg" 
+              alt="Checking a phone over coffee on a Monday morning"
+              srcset="
+                images/desktop/feature-monday-checkin-1000.jpg 1200w,
+                images/tablet/feature-monday-checkin-750.jpg 768w,
+                images/phones/feature-monday-checkin-450.jpg 450w
+              "
+              sizes="(min-width: 1200px) 100vw, 50vw"
+            >
           </div>
           <div>
             <h3>Monday check-ins</h3>
@@ -110,7 +145,17 @@
         </div>
         <div class="playbook-grid">
           <article class="card">
-            <img src="images/playbook-reviews.jpg" alt="A customer typing a review on their phone">
+            <img 
+              loading="lazy" 
+              src="images/playbook-reviews.jpg" 
+              alt="A customer typing a review on their phone"
+              srcset="
+                images/desktop/playbook-reviews-1000.jpg 1200w,
+                images/tablet/playbook-reviews-750.jpg 768w,
+                images/phones/playbook-reviews-450.jpg 450w
+              "
+              sizes="(min-width: 1200px) 100vw, 50vw"
+            >
             <div class="card-body">
               <span class="card-tag">Reviews</span>
               <h3>Turn happy customers into new ones</h3>
@@ -118,7 +163,17 @@
             </div>
           </article>
           <article class="card">
-            <img src="images/playbook-referrals.jpg" alt="A group class stretching together in a yoga studio">
+            <img 
+              loading="lazy" 
+              src="images/playbook-referrals.jpg" 
+              alt="A group class stretching together in a yoga studio"
+              srcset="
+                images/desktop/playbook-referrals-1000.jpg 1200w,
+                images/tablet/playbook-referrals-750.jpg 768w,
+                images/phones/playbook-referrals-450.jpg 450w
+              "
+              sizes="(min-width: 1200px) 100vw, 50vw"
+            >
             <div class="card-body">
               <span class="card-tag">Referrals</span>
               <h3>Referral offers people actually use</h3>
@@ -126,7 +181,17 @@
             </div>
           </article>
           <article class="card">
-            <img src="images/playbook-rebooking.jpg" alt="A customer at the front desk booking her next visit">
+            <img 
+              loading="lazy" 
+              src="images/playbook-rebooking.jpg" 
+              alt="A customer at the front desk booking her next visit"
+              srcset="
+                images/desktop/playbook-rebooking-1000.jpg 1200w,
+                images/tablet/playbook-rebooking-750.jpg 768w,
+                images/phones/playbook-rebooking-450.jpg 450w
+              "
+              sizes="(min-width: 1200px) 100vw, 50vw"
+            >
             <div class="card-body">
               <span class="card-tag">Retention</span>
               <h3>Win back the customers you already had</h3>
@@ -140,7 +205,17 @@
     <section class="section">
       <div class="container">
         <div class="cta-band">
-          <img src="images/team-workshop.jpg" alt="The Calico Media team planning around a whiteboard">
+          <img 
+            loading="lazy" 
+            src="images/team-workshop.jpg" 
+            alt="The Calico Media team planning around a whiteboard"
+            srcset="
+                images/desktop/team-workshop-1000.jpg 1200w,
+                images/tablet/team-workshop-750.jpg 768w,
+                images/phones/team-workshop-450.jpg 450w
+              "
+              sizes="(min-width: 1200px) 100vw, 50vw"
+          >
           <div class="cta-body">
             <h2>Set your first goal with us. It takes 45 minutes.</h2>
             <a class="btn" href="contact.html">Book a demo</a>
